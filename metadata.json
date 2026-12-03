@@ -1,0 +1,6 @@
+{
+  "name": "تیزهوشا | باشگاه کشف و یادگیری",
+  "description": "تیزهوشا؛ فضای یادگیری، آزمون‌های آنلاین سمپاد، منابع هوش و استدلال و معرفی اساتید و آموزشگاه‌های تیزهوشان.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
