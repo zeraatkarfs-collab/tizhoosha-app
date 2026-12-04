@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#175b70">
+<meta name="description" content="تیزهوشا؛ فضای یادگیری و تمرین مهارت‌های هوشی برای آمادگی آزمون‌های استعدادهای درخشان.">
+<title>تیزهوشا | باشگاه کشف و یادگیری</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="app">
+<header>
+  <div class="brand">
+    <div class="brand-mark">
+      <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4">
+        <path d="M7 10c6-3 11-2 13 1v21c-3-3-8-4-13-1z"/>
+        <path d="M33 10c-6-3-11-2-13 1v21c3-3 8-4 13-1z"/>
+        <path d="M20 11v21"/>
+      </svg>
+    </div>
+    <div><h1>تیزهوشا</h1><small>مسیر هوشمند یادگیری</small></div>
+  </div>
+  <div class="header-actions">
+    <button class="icon-btn" onclick="showPage('profile')" aria-label="پروفایل">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main>
+<!-- HOME -->
+<section class="page active" id="home">
+  <div class="hero">
+    <div class="hero-content">
+      <span class="hero-kicker">باشگاه کشف و یادگیری</span>
+      <h2 id="welcomeTitle">آماده‌ای هوشمندتر فکر کنی؟</h2>
+      <p>هر روز یک قدم به هدف بزرگت نزدیک‌تر شو. یادگیری را از همین‌جا شروع کن.</p>
+      <button class="primary-btn" onclick="showPage('skills')">شروع یادگیری</button>
+      <div class="countdown">
+        <div class="count-unit"><strong id="days">--</strong><span>روز</span></div>
+        <div class="count-unit"><strong id="hours">--</strong><span>ساعت</span></div>
+        <div class="count-unit"><strong id="minutes">--</strong><span>دقیقه</span></div>
+        <div class="count-unit"><strong id="seconds">--</strong><span>ثانیه</span></div>
+      </div>
+    </div>
+    <div class="hero-art hero-vector-art" aria-label="تصویرسازی برداری کتاب و دنیای یادگیری" role="img">
+      <svg viewBox="0 0 340 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="heroBookLeft" x1="85" y1="105" x2="170" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#D7F1EC"/></linearGradient>
+          <linearGradient id="heroBookRight" x1="170" y1="105" x2="255" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#F8FFFE"/><stop offset="1" stop-color="#C4E8E8"/></linearGradient>
+        </defs>
+        <circle cx="171" cy="128" r="105" fill="#FFFFFF" fill-opacity=".12"/>
+        <circle cx="171" cy="128" r="82" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="2" stroke-dasharray="5 8"/>
+        <path d="M78 205c26-17 55-17 91 0 36-17 65-17 92 0v19c-28-15-58-15-92 2-34-17-64-17-91-2v-19Z" fill="#164B70" fill-opacity=".18"/>
+        <path d="M79 105c29-15 62-12 90 5v112c-28-17-61-20-90-5V105Z" fill="url(#heroBookLeft)" stroke="#D7F2F1" stroke-width="4"/>
+        <path d="M169 110c29-17 62-20 91-5v112c-29-15-62-12-91 5V110Z" fill="url(#heroBookRight)" stroke="#D7F2F1" stroke-width="4"/>
+        <path d="M169 111v111" stroke="#83BDBB" stroke-width="3"/>
+        <path d="M98 132c18-7 36-6 54 2m-54 15c18-7 36-6 54 2m-54 15c18-7 36-6 54 2m35-34c18-8 36-9 54-3m-54 18c18-8 36-9 54-3m-54 18c18-8 36-9 54-3" stroke="#8CBFBE" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+        <path d="M56 77c-8-16-2-31 13-38 14 13 16 28 1 42" fill="#F2C878"/><path d="M69 79 69 47m0 32-11-20m11 20 12-22" stroke="#D99F54" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M271 74c-18-8-22-24-12-39 18 5 26 19 12 39Z" fill="#75B99A"/><path d="M267 72 260 43" stroke="#4F987B" stroke-width="2.5"/>
+        <path d="M268 167c17-15 36-13 48 2-13 15-31 16-48-2Z" fill="#F3A47F"/><path d="m268 167-15-12v24l15-12Z" fill="#E58C73"/><circle cx="300" cy="165" r="2.5" fill="#fff"/>
+        <path d="m170 37 6 13 14 2-10 10 2 14-12-7-13 7 3-14-10-10 14-2 6-13Z" fill="#F4D17D"/>
+        <circle cx="42" cy="151" r="6" fill="#FFFFFF" fill-opacity=".85"/><circle cx="296" cy="111" r="5" fill="#FFFFFF" fill-opacity=".8"/><circle cx="105" cy="45" r="4" fill="#FFFFFF"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><strong id="statExams">۰</strong><span>آزمون انجام‌شده</span></div>
+    <div class="stat"><strong id="statScore">۰٪</strong><span>میانگین پاسخ صحیح</span></div>
+    <div class="stat"><strong id="statDays">۰</strong><span>روز فعالیت</span></div>
+  </div>
+
+  <div class="section-head">
+    <div><h2>دنیای هوش‌ها</h2><p>توانایی‌های مختلفت را کشف کن</p></div>
+    <button class="link-btn" onclick="showPage('skills')">مشاهده همه</button>
+  </div>
+  <div class="grid-2" id="homeSkills"></div>
+
+  <div class="section-head"><div><h2>یک پیشنهاد برای امروز</h2><p>یادگیری با قدم‌های کوچک</p></div></div>
+  <div class="feature-strip">
+    <div class="feature-symbol">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M12 3l2.2 5.2L20 10l-5.8 1.8L12 17l-2.2-5.2L4 10l5.8-1.8z"/>
+        <path d="M19 16l1.2 2.8L23 20l-2.8 1.2L19 24l-1.2-2.8L15 20l2.8-1.2z"/>
+      </svg>
+    </div>
+    <div><strong>تمرین کوتاه، پیشرفت واقعی</strong><p>امروز ۱۰ سؤال منطقی حل کن و نتیجه‌ات را در بخش آزمون بررسی کن.</p></div>
+  </div>
+
+  <div class="section-head"><div><h2>الهام‌بخش امروز</h2><p>برای ادامه مسیرت</p></div></div>
+  <div class="slider" id="slider">
+    <div class="slide active">
+      <div><h3>پیشرفت، نتیجه استمرار است</h3><p>لازم نیست از همه جلوتر باشی؛ کافی است از دیروز خودت بهتر عمل کنی.</p></div>
+      <div class="slide-art">
+        <svg viewBox="0 0 120 120" fill="none">
+          <path d="M20 94h80" stroke="#8ba9c9" stroke-width="3" stroke-linecap="round"/>
+          <path d="M30 90V70h18v20M52 90V52h18v38M74 90V32h18v58" fill="#8bb8e8" stroke="#477bb6" stroke-width="2"/>
+          <path d="M25 47l25-17 19 5 25-23" stroke="#e4a64d" stroke-width="3" stroke-linecap="round"/>
+          <path d="M86 12h8v8" stroke="#e4a64d" stroke-width="3"/>
+        </svg>
+      </div>
+    </div>
+    <div class="slide">
+      <div><h3>اشتباه کردن بخشی از یادگیری است</h3><p>هر پاسخ اشتباه فرصتی است تا یک نکته تازه یاد بگیری.</p></div>
+      <div class="slide-art">
+        <svg viewBox="0 0 120 120" fill="none">
+          <circle cx="60" cy="60" r="42" fill="#d9eaff"/>
+          <path d="M42 60l12 12 26-29" stroke="#3b8a73" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+    <div class="slide">
+      <div><h3>کنجکاوی را زنده نگه دار</h3><p>سؤال پرسیدن، آغاز کشف جواب‌های تازه است.</p></div>
+      <div class="slide-art">
+        <svg viewBox="0 0 120 120" fill="none">
+          <circle cx="60" cy="52" r="34" fill="#ffe8b5"/>
+          <path d="M49 44c0-12 20-15 24-2 3 10-10 12-13 22M60 76v2" stroke="#a56c27" stroke-width="5" stroke-linecap="round"/>
+          <path d="M60 5v8M105 52h-8M15 52H7" stroke="#e2aa52" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div class="dots"><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div>
+</section>
+
+<!-- SKILLS -->
+<section class="page" id="skills">
+  <div class="section-head"><div><h2>دنیای هوش‌ها</h2><p>هر مهارت، یک مسیر تازه برای فکر کردن</p></div></div>
+  <div class="notice">برای هر بخش می‌توانی تمرین‌ها و آزمون‌های مرتبط را دنبال کنی. محتوای این نسخه نمونه و نمایشی است.</div>
+  <div class="grid-2" id="allSkills"></div>
+  <div id="skillDetail" style="display:none;margin-top:18px"></div>
+</section>
+
+<!-- BOOKS -->
+<section class="page" id="books">
+  <div class="section-head"><div><h2>کتابخانه یادگیری</h2><p>منابع پیشنهادی برای تمرین و مطالعه</p></div></div>
+  <div class="search-box">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.8" cy="10.8" r="7"/><path d="m16 16 5 5"/></svg>
+    <input id="bookSearch" placeholder="جست‌وجوی نام کتاب..." oninput="renderBooks()">
+  </div>
+  <div class="pill-row" id="bookFilters">
+    <button class="pill active" onclick="setBookFilter('همه',this)">همه</button>
+    <button class="pill" onclick="setBookFilter('چهارم',this)">چهارم</button>
+    <button class="pill" onclick="setBookFilter('پنجم',this)">پنجم</button>
+    <button class="pill" onclick="setBookFilter('ششم',this)">ششم</button>
+    <button class="pill" onclick="setBookFilter('منطق',this)">منطق</button>
+    <button class="pill" onclick="setBookFilter('ریاضی',this)">ریاضی</button>
+  </div>
+  <div class="grid-2" id="bookList"></div>
+  <div class="notice">اطلاعات فعلی کتاب‌ها محتوای نمونه است. پس از نصب سرور، این بخش از API کتابخانه دریافت می‌شود؛ تا آن زمان منبع و اعتبار کتاب‌ها تأییدشده نیست.</div>
+</section>
+
+<!-- EXAMS -->
+<section class="page" id="exams">
+  <div class="section-head"><div><h2>آزمون و تمرین</h2><p>دانسته‌هایت را محک بزن</p></div></div>
+  <div id="examIntro" class="card exam-card">
+    <span class="tag">آزمون تألیفی نمونه</span>
+    <h3 style="margin-top:12px">آزمون کوتاه هوش و استدلال</h3>
+    <p>این آزمون شامل ۵ سؤال نمونه است و سؤال رسمی آزمون سمپاد نیست. پس از پایان، پاسخ‌ها و نتیجه‌ات نمایش داده می‌شود.</p>
+    <div class="feature-strip">
+      <div class="feature-symbol">۵</div><div><strong>۵ سؤال</strong><p>زمان پیشنهادی: ۵ دقیقه</p></div>
+    </div>
+    <button class="wide-btn" onclick="startExam()">شروع آزمون</button>
+  </div>
+  <div id="examArea" style="display:none"></div>
+  <div id="examResult" style="display:none"></div>
+  <div class="section-head">
+    <div>
+      <h2>آرشیو آزمون‌های سال‌های گذشته</h2>
+      <p>دفترچه آزمون ورودی پایه هفتم سمپاد از سال ۱۳۹۵ تا ۱۴۰۴</p>
+    </div>
+  </div>
+  <div id="examArchive"></div>
+  <div class="section-head"><div><h2>سوابق تمرین</h2><p>نتایج آزمون‌های قبلی</p></div></div>
+  <div class="card" id="examHistory"><div class="empty">هنوز آزمونی انجام نداده‌ای.</div></div>
+</section>
+
+<!-- MORE -->
+<section class="page" id="more">
+  <div class="section-head"><div><h2>بیشتر بدان</h2><p>بخش‌های تکمیلی تیزهوشا</p></div></div>
+  <div class="more-grid">
+    <button class="more-card" onclick="showPage('mentors')">
+      <div class="feature-symbol">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-7 7-7s7 3 7 7M17 8h5M19.5 5.5v5"/>
+        </svg>
+      </div>
+      <strong>مشاوران و آموزشگاه‌ها</strong><p>آشنایی با مراکز آموزشی و راهنمای انتخاب</p>
+    </button>
+    <button class="more-card" onclick="showPage('schools')">
+      <div class="feature-symbol">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M3 21V8l9-5 9 5v13M7 21v-7h10v7M8 9h.01M12 9h.01M16 9h.01"/>
+        </svg>
+      </div>
+      <strong>دنیای مدارس سمپاد</strong><p>آشنایی با مدارس، فضای آموزشی و مسیر پذیرش</p>
+    </button>
+    <button class="more-card" onclick="showPage('guide')">
+      <div class="feature-symbol">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4.2 1.8c-1.1 1-1.7 1.3-1.7 3M12 17.5v.1"/>
+        </svg>
+      </div>
+      <strong>راهنمای دانش‌آموز</strong><p>پاسخ به پرسش‌های پرتکرار و نکات مطالعه</p>
+    </button>
+    <button class="more-card" onclick="showPage('themes')">
+      <div class="feature-symbol">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M12 3a9 9 0 1 0 9 9c0-1.2-.8-2-2-2h-2a2 2 0 0 1-2-2c0-1.5 1-2 1-3 0-1.1-1.8-2-4-2z"/>
+          <circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="7" cy="15" r="1"/>
+        </svg>
+      </div>
+      <strong>تم و ظاهر برنامه</strong><p>فضای دلخواهت را انتخاب کن</p>
+    </button>
+    <button class="more-card" onclick="showPage('profile')">
+      <div class="feature-symbol">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/>
+        </svg>
+      </div>
+      <strong>پروفایل من</strong><p>مشخصات و تنظیمات حساب</p>
+    </button>
+  </div>
+</section>
+
+<!-- MENTORS -->
+<section class="page" id="mentors">
+  <div class="subpage-head">
+    <button class="back-btn" onclick="showPage('more')" aria-label="بازگشت">→</button>
+    <div><h2>مشاوران و آموزشگاه‌ها</h2><p>راهنمای بررسی گزینه‌های آموزشی</p></div>
+  </div>
+  <div class="notice">این فهرست هنوز به پایگاه داده مراکز واقعی متصل نیست. در نسخه نهایی فقط موارد دارای منبع قابل بررسی نمایش داده می‌شوند؛ اطلاعات نمونه را با مشاور واقعی اشتباه نگیر.</div>
+  <div class="search-box">
+    <input id="mentorSearch"placeholder="جست‌وجو بر اساس تخصص..." oninput="filterMentors()">
+  </div>
+  <div class="pill-row">
+    <button class="pill active" onclick="filterMentorType('همه',this)">همه</button>
+    <button class="pill" onclick="filterMentorType('برنامه‌ریزی',this)">برنامه‌ریزی</button>
+    <button class="pill" onclick="filterMentorType('آموزشگاه',this)">آموزشگاه</button>
+    <button class="pill" onclick="filterMentorType('مشاوره',this)">مشاوره</button>
+  </div>
+  <div id="mentorList"></div>
+  <div class="card" style="margin-top:15px">
+    <h3 style="font-size:14px">پیش از انتخاب مشاور چه چیزهایی را بررسی کنیم؟</h3>
+    <ul class="small muted" style="line-height:2.2;padding-right:18px">
+      <li>سابقه و مدارک قابل بررسی</li>
+      <li>شفافیت هزینه و شرایط جلسات</li>
+      <li>تناسب روش آموزشی با نیاز دانش‌آموز</li>
+      <li>پرهیز از وعده قبولی قطعی و تضمینی</li>
+      <li>هماهنگی و تصمیم‌گیری با والدین</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SCHOOLS -->
+<section class="page" id="schools">
+  <div class="subpage-head">
+    <button class="back-btn" onclick="showPage('more')" aria-label="بازگشت">→</button>
+    <div><h2>دنیای مدارس سمپاد</h2><p>آشنایی با فضای مدارس استعدادهای درخشان</p></div>
+  </div>
+  <div class="hero" style="min-height:180px">
+    <div class="hero-content" style="max-width:75%">
+      <h2 style="font-size:22px">مسیر یادگیری فراتر از یک آزمون است</h2>
+      <p>با شناخت بهتر محیط آموزشی، آگاهانه‌تر برای آینده تصمیم بگیر.</p>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 150 150" fill="none">
+        <path d="M20 125V53l55-30 55 30v72" fill="#fff" opacity=".9"/>
+        <path d="M12 125h126M55 125V85h40v40" stroke="#3976b5" stroke-width="4"/>
+        <path d="M42 65h12M96 65h12M42 78h12M96 78h12" stroke="#76a8d7" stroke-width="5" stroke-linecap="round"/>
+        <path d="M75 10v17M66 18h18" stroke="#ffdf91" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+  <div class="section-head"><div><h2>سمپاد چیست؟</h2></div></div>
+  <div class="card">
+    <p class="small" style="line-height:2.2;margin:0">
+      سمپاد، سازمان ملی پرورش استعدادهای درخشان است. مدارس زیرمجموعه آن برای دانش‌آموزان پذیرفته‌شده در فرایندهای پذیرش مربوط، برنامه‌های آموزشی ویژه ارائه می‌کنند. شرایط پذیرش، ظرفیت‌ها و شیوه آزمون ممکن است در هر سال تغییر کند؛ بنابراین اطلاعیه‌های رسمی همان سال را ملاک قرار بده.
+    </p>
+  </div>
+  <div class="section-head"><div><h2>چه چیزهایی را بهتر است بشناسی؟</h2></div></div>
+  <div class="feature-strip"><div class="feature-symbol">۱</div><div><strong>روش آموزشی</strong><p>درباره شیوه تدریس، فعالیت‌های علمی و برنامه‌های مدرسه تحقیق کن.</p></div></div>
+  <div class="feature-strip"><div class="feature-symbol">۲</div><div><strong>فضای مدرسه</strong><p>محیط، امکانات، مسیر رفت‌وآمد و شرایط تحصیل را بررسی کن.</p></div></div>
+  <div class="feature-strip"><div class="feature-symbol">۳</div><div><strong>تناسب با خودت</strong><p>علاقه، آرامش، سبک یادگیری و شرایط زندگی‌ات را در تصمیم‌گیری در نظر بگیر.</p></div></div>
+  <div class="notice">قبولی در یک مدرسه خاص، معیار ارزشمندی یا توانایی یک دانش‌آموز نیست. انتخاب مدرسه باید با شناخت و مشورت انجام شود.</div>
+</section>
+
+<!-- GUIDE -->
+<section class="page" id="guide">
+  <div class="subpage-head">
+    <button class="back-btn" onclick="showPage('more')" aria-label="بازگشت">→</button>
+    <div><h2>راهنمای دانش‌آموز</h2><p>پرسش‌های متداول درباره یادگیری و آزمون</p></div>
+  </div>
+  <div id="faqList"></div>
+</section>
+
+<!-- THEMES -->
+<section class="page" id="themes">
+  <div class="subpage-head">
+    <button class="back-btn" onclick="showPage('more')" aria-label="بازگشت">→</button>
+    <div><h2>انتخاب تم برنامه</h2><p>فضای بصری مورد علاقه‌ات را انتخاب کن</p></div>
+  </div>
+  <div class="notice">هر تم رنگ‌بندی و تصویرسازی برداری اختصاصی خودش را دارد؛ ساده، هماهنگ و بدون شلوغی.</div>
+  <div class="theme-grid" id="themeGrid"></div>
+</section>
+
+<!-- PROFILE -->
+<section class="page" id="profile">
+  <div class="section-head"><div><h2>پروفایل من</h2><p>اطلاعات پایه برای شخصی‌سازی برنامه</p></div></div>
+  <div class="card profile-form">
+    <label for="studentName">نام نمایشی</label>
+    <input id="studentName" maxlength="35" placeholder="نام خودت را وارد کن">
+    <label for="studentGrade">پایه تحصیلی</label>
+    <select id="studentGrade">
+      <option value="">انتخاب پایه</option>
+      <option value="چهارم">چهارم</option>
+      <option value="پنجم">پنجم</option>
+      <option value="ششم">ششم</option>
+    </select>
+    <label for="examDate">تاریخ هدف (اختیاری)</label>
+    <input id="examDate" type="date">
+    <button class="wide-btn" onclick="saveProfile()">ذخیره اطلاعات</button>
+    <p class="small muted">اطلاعات این نسخه فقط در حافظه همین مرورگر ذخیره می‌شود.</p>
+  </div>
+  <div class="section-head"><div><h2>تنظیمات داده‌ها</h2></div></div>
+  <div class="card">
+    <p class="small muted">برای حذف اطلاعات ذخیره‌شده روی این دستگاه، از دکمه زیر استفاده کن.</p>
+    <button class="outline-btn" onclick="resetData()">پاک‌سازی اطلاعات برنامه</button>
+  </div>
+</section>
+
+</main>
+
+<nav class="bottom-nav" aria-label="ناوبری اصلی">
+  <div class="nav-inner">
+    <button class="nav-item active" data-page="home" onclick="showPage('home')">
+      <span class="nav-shape">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z"/></svg>
+      </span>خانه
+    </button>
+    <button class="nav-item" data-page="skills" onclick="showPage('skills')">
+      <span class="nav-shape">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 14.5 9.5 21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/></svg>
+      </span>هوش‌ها
+    </button>
+    <button class="nav-item" data-page="books" onclick="showPage('books')">
+      <span class="nav-shape">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5.5c4-1.5 7-1 9 1v14c-2-2-5-2.5-9-1zM21 5.5c-4-1.5-7-1-9 1v14c2-2 5-2.5 9-1z"/></svg>
+      </span>کتابخانه
+    </button>
+    <button class="nav-item" data-page="exams" onclick="showPage('exams')">
+      <span class="nav-shape">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>
+      </span>آزمون
+    </button>
+    <button class="nav-item" data-page="more" onclick="showPage('more')">
+      <span class="nav-shape">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg>
+      </span>بیشتر
+    </button>
+  </div>
+</nav>
+</div>
+
+<script src="app.js" defer></script>
+<script src="exam-archive.js"></script>
+</body>
+</html>
