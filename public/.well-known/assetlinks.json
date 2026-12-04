@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.zeraatkarfs_collab.twa",
+        "sha256_cert_fingerprints": ["DB:A4:53:C3:30:44:60:46:9D:63:6A:0E:4F:D6:65:CF:A1:39:F2:DD:06:8A:C5:96:ED:22:88:7B:FF:C9:34:E2"]
+      }
+    }]
